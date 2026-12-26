@@ -470,3 +470,70 @@
 2026-12-26 18:46:48.944 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
 2026-12-26 18:46:49.663 | MINIGAME_SPACE | LIVE | src=coast | v=-616.7px/s | y_curr=50.2 | y_pred=25.6 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=143.7
 2026-12-26 18:46:49.979 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:04:19.059 | STATE | UNKNOWN -> IDLE_THROW (thấy throw_btn=0.830)
+2026-12-26 19:04:19.193 | THROW | LIVE | score=0.8300 | method=key key='e' | count=25
+2026-12-26 19:04:19.587 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:04:20.355 | MINIGAME_SPACE | LIVE | src=coast | v=-530.7px/s | y_curr=43.7 | y_pred=22.5 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=140.6
+2026-12-26 19:04:20.690 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:04:22.806 | GIFT_CLICK | LIVE | score=0.9580 | thr=0.82 | scale=1.00 | norm=(0.6946,0.6190) | px=(1333,650) | match=199.0ms | count=111
+2026-12-26 19:04:24.579 | GIFT_CLICK | LIVE | score=0.9089 | thr=0.82 | scale=1.00 | norm=(0.3319,0.7448) | px=(637,782) | match=201.6ms | count=112
+2026-12-26 19:04:38.760 | GIFT_CLICK | LIVE | score=0.9113 | thr=0.82 | scale=1.05 | norm=(0.6404,0.6667) | px=(1229,700) | match=201.1ms | count=113
+2026-12-26 19:04:40.882 | GIFT_CLICK | LIVE | score=0.9149 | thr=0.82 | scale=1.00 | norm=(0.3215,0.7143) | px=(617,750) | match=197.1ms | count=114
+2026-12-26 19:04:52.654 | STATE | ROLLING_FLIGHT -> IDLE_THROW (thấy throw_btn=0.964)
+2026-12-26 19:04:52.787 | THROW | LIVE | score=0.9994 | method=key key='e' | count=26
+2026-12-26 19:04:53.168 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:04:53.888 | MINIGAME_SPACE | LIVE | src=coast | v=-603.5px/s | y_curr=47.5 | y_pred=23.3 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=143.2
+2026-12-26 19:04:54.211 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:05:09.227 | GIFT_CLICK | LIVE | score=0.9091 | thr=0.82 | scale=1.00 | norm=(0.6290,0.5962) | px=(1207,626) | match=188.1ms | count=115
+2026-12-26 19:05:11.658 | GIFT_CLICK | LIVE | score=0.9155 | thr=0.82 | scale=1.00 | norm=(0.3465,0.6743) | px=(665,708) | match=193.6ms | count=116
+2026-12-26 19:05:24.745 | STATE | ROLLING_FLIGHT -> IDLE_THROW (thấy throw_btn=1.000)
+2026-12-26 19:05:24.874 | THROW | LIVE | score=0.9989 | method=key key='e' | count=27
+2026-12-26 19:05:25.236 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:05:25.992 | MINIGAME_SPACE | LIVE | src=coast | v=-584.2px/s | y_curr=45.7 | y_pred=22.3 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=142.4
+2026-12-26 19:05:26.313 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:05:28.417 | GIFT_CLICK | LIVE | score=0.9463 | thr=0.82 | scale=1.00 | norm=(0.3476,0.6971) | px=(667,732) | match=194.0ms | count=117
+2026-12-26 19:05:31.542 | GIFT_CLICK | LIVE | score=0.8704 | thr=0.82 | scale=1.05 | norm=(0.6331,0.7048) | px=(1215,740) | match=188.1ms | count=118
+2026-12-26 19:05:40.306 | GIFT_CLICK | LIVE | score=0.9139 | thr=0.82 | scale=1.00 | norm=(0.3424,0.7467) | px=(657,784) | match=204.0ms | count=119
+2026-12-26 19:05:42.702 | GIFT_CLICK | LIVE | score=0.9235 | thr=0.82 | scale=1.00 | norm=(0.6248,0.6876) | px=(1199,722) | match=187.7ms | count=120
+2026-12-26 19:05:44.819 | GIFT_CLICK | LIVE | score=0.8442 | thr=0.82 | scale=1.05 | norm=(0.3538,0.7181) | px=(679,754) | match=190.2ms | count=121
+2026-12-26 19:05:54.352 | STATE | ROLLING_FLIGHT -> IDLE_THROW (thấy throw_btn=1.000)
+2026-12-26 19:05:54.482 | THROW | LIVE | score=0.9995 | method=key key='e' | count=28
+2026-12-26 19:05:54.869 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:05:55.572 | MINIGAME_SPACE | LIVE | src=coast | v=-644.2px/s | y_curr=51.3 | y_pred=25.5 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=144.7
+2026-12-26 19:05:55.889 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:05:57.623 | GIFT_CLICK | LIVE | score=0.8874 | thr=0.82 | scale=1.05 | norm=(0.7311,0.6210) | px=(1403,652) | match=185.9ms | count=122
+2026-12-26 19:06:01.469 | GIFT_CLICK | LIVE | score=0.9126 | thr=0.82 | scale=1.00 | norm=(0.3288,0.5810) | px=(631,610) | match=191.3ms | count=123
+2026-12-26 19:06:13.041 | GIFT_CLICK | LIVE | score=0.9538 | thr=0.82 | scale=1.00 | norm=(0.6331,0.6629) | px=(1215,696) | match=186.1ms | count=124
+2026-12-26 19:06:16.188 | GIFT_CLICK | LIVE | score=0.9404 | thr=0.82 | scale=1.00 | norm=(0.3632,0.7390) | px=(697,776) | match=188.6ms | count=125
+2026-12-26 19:06:26.459 | STATE | ROLLING_FLIGHT -> IDLE_THROW (thấy throw_btn=0.999)
+2026-12-26 19:06:26.587 | THROW | LIVE | score=0.9994 | method=key key='e' | count=29
+2026-12-26 19:06:26.951 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:06:27.677 | MINIGAME_SPACE | LIVE | src=coast | v=-732.5px/s | y_curr=52.2 | y_pred=22.9 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=143.7
+2026-12-26 19:06:28.013 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:06:30.184 | GIFT_CLICK | LIVE | score=0.9283 | thr=0.82 | scale=1.00 | norm=(0.6957,0.6305) | px=(1335,662) | match=208.2ms | count=126
+2026-12-26 19:06:32.360 | GIFT_CLICK | LIVE | score=0.8896 | thr=0.82 | scale=1.00 | norm=(0.3601,0.6343) | px=(691,666) | match=207.1ms | count=127
+2026-12-26 19:06:35.607 | GIFT_CLICK | LIVE | score=0.9877 | thr=0.82 | scale=1.00 | norm=(0.7019,0.5790) | px=(1347,608) | match=195.2ms | count=128
+2026-12-26 19:06:39.456 | GIFT_CLICK | LIVE | score=0.9383 | thr=0.82 | scale=1.00 | norm=(0.3580,0.6610) | px=(687,694) | match=207.4ms | count=129
+2026-12-26 19:06:45.896 | GIFT_CLICK | LIVE | score=0.9428 | thr=0.82 | scale=1.00 | norm=(0.6842,0.7010) | px=(1313,736) | match=212.8ms | count=130
+2026-12-26 19:06:58.268 | STATE | ROLLING_FLIGHT -> IDLE_THROW (thấy throw_btn=0.999)
+2026-12-26 19:06:58.400 | THROW | LIVE | score=0.9994 | method=key key='e' | count=30
+2026-12-26 19:06:58.770 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:10:59.247 | STATE | UNKNOWN -> IDLE_THROW (thấy throw_btn=0.962)
+2026-12-26 19:10:59.393 | THROW | LIVE | score=0.9994 | method=key key='e' | count=31
+2026-12-26 19:10:59.773 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:11:00.486 | MINIGAME_SPACE | LIVE | src=coast | v=-653.0px/s | y_curr=49.5 | y_pred=23.4 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=143.4
+2026-12-26 19:11:00.807 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:11:02.672 | GIFT_CLICK | LIVE | score=0.9584 | thr=0.82 | scale=1.00 | norm=(0.3757,0.6952) | px=(721,730) | match=208.4ms | count=131
+2026-12-26 19:11:05.964 | GIFT_CLICK | LIVE | score=0.9316 | thr=0.82 | scale=1.00 | norm=(0.6269,0.7200) | px=(1203,756) | match=202.5ms | count=132
+2026-12-26 19:11:14.518 | GIFT_CLICK | LIVE | score=0.9057 | thr=0.82 | scale=1.00 | norm=(0.3424,0.5467) | px=(657,574) | match=211.8ms | count=133
+2026-12-26 19:11:19.351 | GIFT_CLICK | LIVE | score=0.9547 | thr=0.82 | scale=1.00 | norm=(0.6321,0.6610) | px=(1213,694) | match=187.6ms | count=134
+2026-12-26 19:11:31.064 | STATE | ROLLING_FLIGHT -> IDLE_THROW (thấy throw_btn=0.999)
+2026-12-26 19:11:31.193 | THROW | LIVE | score=0.9994 | method=key key='e' | count=32
+2026-12-26 19:11:31.502 | STATE | IDLE_THROW -> MINIGAME_TIMING (xác nhận cancel_lbl=1.000)
+2026-12-26 19:11:32.278 | MINIGAME_SPACE | LIVE | src=coast | v=-667.0px/s | y_curr=52.2 | y_pred=25.5 | target=26.0 [4.0..48.0] | lead=40.0ms | fps=143.1
+2026-12-26 19:11:32.609 | STATE | MINIGAME_TIMING -> ROLLING_FLIGHT (minigame_handler hoàn tất)
+2026-12-26 19:11:34.410 | GIFT_CLICK | LIVE | score=0.9045 | thr=0.82 | scale=1.00 | norm=(0.3590,0.6762) | px=(689,710) | match=197.8ms | count=135
+2026-12-26 19:11:36.602 | GIFT_CLICK | LIVE | score=0.9082 | thr=0.82 | scale=1.00 | norm=(0.7509,0.6914) | px=(1441,726) | match=205.6ms | count=136
+2026-12-26 19:11:39.839 | GIFT_CLICK | LIVE | score=0.9410 | thr=0.82 | scale=1.00 | norm=(0.3288,0.7238) | px=(631,760) | match=202.4ms | count=137
+2026-12-26 19:11:46.606 | GIFT_CLICK | LIVE | score=0.9902 | thr=0.82 | scale=1.00 | norm=(0.6311,0.5981) | px=(1211,628) | match=212.5ms | count=138
+2026-12-26 19:11:50.462 | GIFT_CLICK | LIVE | score=0.9570 | thr=0.82 | scale=1.00 | norm=(0.3497,0.6724) | px=(671,706) | match=200.5ms | count=139
