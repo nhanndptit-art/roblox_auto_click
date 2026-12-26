@@ -1,0 +1,24 @@
+{
+  "title": "Roblox",
+  "mode": "windowed",
+  "client": {
+    "left": 0,
+    "top": 29,
+    "width": 1920,
+    "height": 1051
+  },
+  "window": {
+    "left": -9,
+    "top": -9,
+    "width": 1938,
+    "height": 1098
+  },
+  "monitor": {
+    "left": 0,
+    "top": 0,
+    "width": 1920,
+    "height": 1080
+  },
+  "dpi_aware": true,
+  "saved_at": "2026-12-25T23:30:04+07:00"
+}
